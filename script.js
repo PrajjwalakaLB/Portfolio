@@ -1,8 +1,4 @@
-/* script.js */
 
-// ==========================================
-// PORTFOLIO DATA (EDIT HERE IF NEEDED)
-// ==========================================
 let projectsData = [
     {
         id: 1,
